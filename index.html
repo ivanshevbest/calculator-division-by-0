@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" id="input1" placeholder="Введите первое число">
+        <select id="operation">
+            <option value="add">Сложение</option>
+            <option value="subtract">Вычитание</option>
+            <option value="multiply">Умножение</option>
+            <option value="divide">Деление</option>
+            <option value="sqrt">Квадратный корень</option>
+            <option value="sin">Синус</option>
+            <option value="cos">Косинус</option>
+        </select>
+        <input type="text" id="input2" placeholder="Введите второе число (не требуется для корня, синуса и косинуса)">
+        <button onclick="calculate()">Вычислить</button>
+        <p id="result"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
